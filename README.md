@@ -1,11 +1,3 @@
-<div align="center">
-
-**SOFTWARE DEVELOPMENT · PROGRAMMING · DIGITAL TOOLS**
-
-</div>
-
----
-
 ## GitHub Overview
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9)
