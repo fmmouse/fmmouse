@@ -12,15 +12,9 @@
 
 ## Contribution Activity
 
-<table width="100%" bgcolor="#0D1117">
-<tr>
-<td align="center" bgcolor="#0D1117">
-
-<img src="https://ghchart.rshah.org/9CA3AF/fmmouse" alt="Contribution Activity" width="100%" />
-
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fmmouse&bg_color=0D1117&color=C9D1D9&line=9CA3AF&point=FFFFFF&area=true&hide_border=true&radius=12" alt="Contribution Activity" width="100%" />
+</div>
 
 ---
 
