@@ -1,13 +1,13 @@
 ## GitHub Overview
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&card_width=400&line_height=20&text_bold=false&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9" alt="GitHub Stats" width="400" />
+  <img src="https://github-stats-extended.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&card_width=495&line_height=20&text_bold=false&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9" alt="GitHub Stats" width="100%" />
 </div>
 
 ## Language Distribution
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=fmmouse&layout=compact&langs_count=6&card_width=400&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Most Used Languages" width="400" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=fmmouse&layout=compact&langs_count=6&card_width=495&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Most Used Languages" width="100%" />
 </div>
 
 ## Contribution Activity
