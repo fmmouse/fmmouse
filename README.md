@@ -37,7 +37,7 @@ Interested in software development, programming, automation, and building indepe
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fmmouse&bg_color=0D1117&color=C9D1D9&line=9CA3AF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity" width="100%" />
+<img src="https://ghchart.rshah.org/9CA3AF/fmmouse" alt="GitHub Contribution Graph" width="100%" />
 
 </div>
 
@@ -69,8 +69,6 @@ Interested in software development, programming, automation, and building indepe
 ---
 
 <div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=fmmouse&style=flat-square&color=6B7280&label=PROFILE+VIEWS)
 
 **© 2026 fmmouse**
 
