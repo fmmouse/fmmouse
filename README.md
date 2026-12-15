@@ -1,6 +1,8 @@
-## Developer Profile
+<div align="center">
 
-Software Development · Programming · Independent Tools
+**SOFTWARE DEVELOPMENT · PROGRAMMING · DIGITAL TOOLS**
+
+</div>
 
 ---
 
@@ -8,7 +10,7 @@ Software Development · Programming · Independent Tools
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9)
 
-## Most Used Languages
+## Language Distribution
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fmmouse&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&cache_seconds=3600)
 
