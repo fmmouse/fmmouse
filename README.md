@@ -22,7 +22,7 @@ Interested in software development, programming, automation, and building indepe
 
 <img src="https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9" alt="GitHub Overview" width="100%" />
 
-</div> 
+</div>
 
 ## Most Used Languages
 
