@@ -1,7 +1,7 @@
 ## GitHub Overview
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9" alt="GitHub Stats" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9&v=2" alt="GitHub Stats" width="100%" />
 </div>
 
 ## Language Distribution
@@ -13,7 +13,7 @@
 ## Contribution Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fmmouse&bg_color=0D1117&color=C9D1D9&line=9CA3AF&point=FFFFFF&area=true&hide_border=true&radius=12" alt="Contribution Activity" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fmmouse&bg_color=0D1117&color=C9D1D9&line=9CA3AF&point=FFFFFF&area=true&hide_border=true&radius=12&v=2" alt="Contribution Activity" width="100%" />
 </div>
 
 ---
