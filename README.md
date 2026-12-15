@@ -47,5 +47,5 @@
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-fmmouse-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/fmmouse)
-[![Discord](https://img.shields.io/badge/Discord-fmmouss-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/YOUR_USER_ID)
+[![Discord](https://img.shields.io/badge/Discord-fmmouss-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1117719549647790100)
 [![Telegram](https://img.shields.io/badge/Telegram-fmmouse-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/fmmouse)
