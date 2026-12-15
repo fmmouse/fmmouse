@@ -1,26 +1,26 @@
 ## GitHub Overview
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9" alt="GitHub Stats" width="100%" />
-
+<img src="https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9" alt="GitHub Stats" width="100%" />
 </div>
 
 ## Language Distribution
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fmmouse&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&cache_seconds=3600" alt="Most Used Languages" width="80%" />
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fmmouse&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&cache_seconds=3600" alt="Most Used Languages" width="100%" />
 </div>
 
 ## Contribution Activity
 
-<div align="center">
+<table width="100%" bgcolor="#0D1117">
+<tr>
+<td align="center" bgcolor="#0D1117">
 
 <img src="https://ghchart.rshah.org/9CA3AF/fmmouse" alt="Contribution Activity" width="100%" />
 
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
