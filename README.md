@@ -1,14 +1,20 @@
 ## GitHub Overview
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9)
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=fmmouse&show_icons=true&include_all_commits=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&icon_color=9CA3AF&text_color=C9D1D9" alt="GitHub Stats" width="100%" />
+</div>
 
 ## Language Distribution
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fmmouse&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&cache_seconds=3600)
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fmmouse&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&cache_seconds=3600" alt="Most Used Languages" width="100%" />
+</div>
 
 ## Contribution Activity
 
-![Contribution Graph](https://ghchart.rshah.org/9CA3AF/fmmouse)
+<div align="center">
+<img src="https://ghchart.rshah.org/9CA3AF/fmmouse" alt="Contribution Activity" width="100%" />
+</div>
 
 ---
 
@@ -41,5 +47,5 @@
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-fmmouse-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/fmmouse)
-[![Discord](https://img.shields.io/badge/Discord-fmmouss-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1117719549647790100)
+[![Discord](https://img.shields.io/badge/Discord-fmmouss-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/YOUR_USER_ID)
 [![Telegram](https://img.shields.io/badge/Telegram-fmmouse-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/fmmouse)
